@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptography Quiz | CipherVerse</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/quiz.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div id="loading-screen"><div class="loader"></div></div>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">CipherVerse</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="playground.html">Playground</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+    </nav>
+
+    <section class="quiz-section">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Knowledge Challenge</h2>
+            <p>Test your cryptographic skills and climb the leaderboard.</p>
+        </div>
+
+        <div class="quiz-card" data-aos="fade-up">
+            <div id="quiz-container">
+                <div class="progress-container">
+                    <div class="progress-text">
+                        <span>Question <span id="current-question-num">1</span> of <span id="total-questions">10</span></span>
+                    </div>
+                    <div class="progress-bar">
+                        <div id="progress-bar-inner"></div>
+                    </div>
+                </div>
+
+                <div id="question-container">
+                    <h3 id="question">Loading question...</h3>
+                    <div id="options" class="options-container">
+                        <!-- Options will be injected here -->
+                    </div>
+                </div>
+            </div>
+
+            <div id="result-container" style="display: none;">
+                <i class="fas fa-trophy" style="font-size: 80px; color: gold; margin-bottom: 20px;"></i>
+                <h2>Quiz Completed!</h2>
+                <p>Your final score is:</p>
+                <div class="score-display" id="final-score">0 / 10</div>
+                <button id="restart-btn">Try Again</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <a href="index.html" class="logo" style="font-size: 22px;">CipherVerse</a>
+                <p style="margin-top: 15px;">A professional portfolio project showcasing interactive web development and cryptographic principles.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                </div>
+
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Cryptography</a></li>
+                    <li><a href="playground.html">Cipher Playground</a></li>
+                    <li><a href="quiz.html">Knowledge Quiz</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="mailto:contact@cipherverse.com">contact@cipherverse.com</a></li>
+                    <li><a href="#">Support Center</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CipherVerse. Developed with <i class="fas fa-heart" style="color: var(--primary);"></i> for the Crypto Community.</p>
+        </div>
+    </footer>
+
+
+    <script src="js/app.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+/* Quiz Page Styles */
+.quiz-section {
+    padding: 150px 8% 80px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.quiz-card {
+    background: var(--card-bg);
+    width: 100%;
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 30px rgba(0, 229, 255, 0.1);
+}
+
+.progress-container {
+    margin-bottom: 30px;
+}
+
+.progress-text {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progress-bar-inner {
+    height: 100%;
+    background: var(--primary);
+    width: 0%;
+    transition: 0.4s ease;
+    box-shadow: 0 0 10px var(--primary);
+}
+
+#question {
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: var(--text-main);
+    line-height: 1.4;
+}
+
+.options-container {
+    display: grid;
+    gap: 15px;
+}
+
+.option-btn {
+    padding: 18px 25px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    color: var(--text-main);
+    text-align: left;
+    font-size: 16px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.option-btn:hover {
+    background: rgba(0, 229, 255, 0.1);
+    border-color: var(--primary);
+    transform: translateX(5px);
+}
+
+/* Result Container */
+#result-container {
+    text-align: center;
+}
+
+.score-display {
+    font-size: 60px;
+    color: var(--primary);
+    margin: 30px 0;
+    font-weight: 800;
+}
+
+#restart-btn {
+    padding: 15px 40px;
+    background: var(--primary);
+    color: black;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+#restart-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px var(--primary);
+}
